@@ -1,0 +1,15 @@
+[
+  {
+    "type": "valid",
+    "username": "--Mobile Number--"
+
+  },
+  {
+    "type": "invalid_format",
+    "username": "123"
+  },
+  {
+    "type": "unknown_number",
+    "username": "9999999999"
+  }
+]
